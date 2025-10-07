@@ -1,0 +1,159 @@
+
+<html>
+<head>
+<style>
+
+body {
+
+background-image:linear-gradient(blue, purple);
+
+
+}
+
+ #text {
+    display:flex;
+    justify-content: center;
+    font-size:30px;
+
+ }
+ .pictures {
+margin-left:410px;
+
+ }
+
+ p {
+ 	position:justify;
+ 	padding: 10px 20px;
+ 	margin-left: 80px;
+ 	margin-right: 80px;
+ 	font-size: 20px;
+ }
+
+ul {
+	list-style-type:none;
+	padding: 10px;
+	height: 50px;
+	background-color: #333;
+	margin: 0;
+	display:flex;
+}	
+li {
+	position: flex;
+}
+
+li a {
+	display: block;
+	text-align: center;
+	padding: 14px 16px;
+	text-decoration: none;
+	color: white;
+}
+li a:hover {
+	background-color: #111;
+}
+
+.active {
+	background-color: #04AA6D;
+}
+.dropbtn {
+	color: white;
+	text-align: left;
+	padding: 14px 16px;
+  display:block;
+      
+    }
+
+    
+    .dropdown {
+      
+      background-color: #333;
+     position:relative;
+    }
+      
+    
+    .dropdown:hover .dropbtn {
+      background-color: #111;
+      
+       
+    }
+    .link {
+display:none;
+position:absolute;
+z-index:1;
+
+    }
+
+    .link a {
+
+    	background-color:#333;
+    	color:white;
+    	padding: 10px 10px;
+    	text-decoration:none;
+    	display:block;
+    	text-align:left;
+    }
+
+    .link a:hover {
+    	background-color: #111;
+    	
+    }
+
+
+    .dropdown:hover .link {
+    	display:block;
+    	}
+
+    .dropdown:hover .dropbtn {
+
+    	background-color: #111;
+    }	
+</style>
+</head>
+<body>
+<ul>
+	<li><a href = "toronto2.html">Home</a></li>
+	<li><a href = "contact1.html">Contact</a></li>
+	<li><a href = "about1.html">About</a></li>
+  <li class = "dropdown"><a href = "#" class = "dropbtn">Cities</a>
+  <div class = "link">
+    <a href = "Mississuaga2.html">Mississauga</a>
+    <a href = "Brampton1.html">Brampton</a>
+    <a href = "Ottawa1.html">Ottawa</a>
+</div>
+</li>
+</ul>
+
+
+<div id = "text"></div>
+
+<p>	My name is Sam, and I’m 16 years old. I live in Mississauga, Ontario, with my parents, and a younger brother I was born on April 16, 2009. I’m currently a high school student with a strong interest in Science and business. I enjoy spending time with friends, learning new things, and challenging myself to grow. Whether it's through school projects or hobbies, I’m always looking for ways to improve and explore what I’m passionate about. I enjoy playing the guitar, working out, playing soccer and listening to music. One thing im working on improving is my programming skills.</p>
+
+
+<div class = "pictures">
+<img src = "https://cdn.creazilla.com/cliparts/23700/football-futbolo-kamuolys-clipart-lg.png" height = 500 width = 500 >
+
+<img src = "https://freesvg.org/img/papapishu_guitar_4.png" height = 500 width = 500>
+
+</div>
+<script>
+
+const message = "About Us";
+    let i = 0;
+
+    function typeWriter(){
+        if (i < message.length) {
+            document.getElementById("text").textContent += message.charAt(i);
+            i++;
+            setTimeout(typeWriter, 100);
+            }
+        }
+
+        typeWriter();
+
+</script>
+
+
+
+
+</body>
+</html>

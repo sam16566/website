@@ -1,0 +1,192 @@
+
+<html>
+
+<style>
+body {
+	background-image:linear-gradient(blue, orange);;
+}
+.form {
+	width: 600px;
+	height: 350px;
+	margin: auto;
+	margin-top: 100px;
+	padding: 50px;
+	background-color:#a19b8c;
+	border-radius: 100px;
+	box-shadow: 10px 10px 10px rgba(0, 0, 0, 0, 1);
+}
+ul {
+	list-style-type:none;
+	padding: 10px;
+	height: 50px;
+	background-color: #333;
+	margin: 0;
+	display:flex;
+}	
+li {
+	position: flex;
+}
+
+li a {
+	display: block;
+	text-align: center;
+	padding: 14px 16px;
+	text-decoration: none;
+	color: white;
+}
+li a:hover {
+	background-color: #111;
+}
+
+.active {
+	background-color: #04AA6D;
+}
+.dropbtn {
+	color: white;
+	text-align: left;
+	padding: 14px 16px;
+  display:block;
+      
+    }
+
+    
+    .dropdown {
+      
+      background-color: #333;
+     position:relative;
+    }
+      
+    
+    .dropdown:hover .dropbtn {
+      background-color: #111;
+      
+       
+    }
+    .link {
+display:none;
+position:absolute;
+z-index:1;
+
+    }
+
+    .link a {
+
+    	background-color:#333;
+    	color:white;
+    	padding: 10px 10px;
+    	text-decoration:none;
+    	display:block;
+    	text-align:left;
+    }
+
+    .link a:hover {
+    	background-color: #111;
+    	
+    }
+
+
+    .dropdown:hover .link {
+    	display:block;
+    	}
+
+    .dropdown:hover .dropbtn {
+
+    	background-color: #111;
+    }
+
+    button {
+    	border-radius:20px;
+    	background-color:#4CAF50;
+    	color:white;
+    	padding:10px;
+    }
+</style>
+<body>
+	<ul>
+	<li><a href = "toronto2.html">Home</a></li>
+	<li><a href = "contact1.html">Contact</a></li>
+	<li><a href = "about1.html">About</a></li>
+  <li class = "dropdown"><a href = "#" class = "dropbtn">Cities</a>
+  <div class = "link">
+    <a href = "Mississuaga2.html">Mississauga</a>
+    <a href = "Brampton1.html">Brampton</a>
+    <a href = "Ottawa1.html">Ottawa</a>
+</div>
+</li>
+</ul>
+
+<div class = "form">
+<form onsubmit = "return validateForm()">
+	<center><h1>Contact Us</h1><center>
+
+<title>Form</title>
+<label>Name</label>
+<input type = "text" id = "name"><br><br>
+
+<label>Email</label>
+<input type = "text" id = "email"><br><br>
+
+<label>Currently A Citizen:</label>
+<input type = "radio" id = "Yes" name = "abc" value = "Yes">
+<label>Yes</label>
+<input type = "radio" id = "No" name = "abc" value = "No">
+<label>No</label><br><br>
+
+<label>Gender:</label>
+<input type = "radio" id = "female" name = "Gender" value  = "female">
+
+<label>Female</label>
+<input type = "radio" id = "male" name = "Gender" value = "male">
+<label>Male</label><br><br>
+
+
+<label>Message:</label>
+<input type = "text" id = message name = message rows = 10 columns = 5><br><br>
+<label>Other Ways to Contact:
+
+Email - smamkottil@gmail.com
+
+</label><br><br>
+
+<input type = "submit" value = "Submit" onclick = "myFunction()">
+<p id = "error"></p>
+
+</div>
+
+</form>
+</body>
+<script>
+
+    function validateForm(){
+
+        let name = document.getElementById("name").value;
+        let email = document.getElementById("email").value;
+        let error = "";
+
+        if (name =="") {
+            error = error + "Name is required";
+
+        }
+         else if (!/^[A-Za-z\s]+$/.test(name)) {
+    
+            error = error + "Numbers are not allowed";
+        }
+        if (email =="" || !email.includes("@")) {
+
+            error = error + " Valid email is required";
+        }
+
+        if (error !== "" ) {
+            document.getElementById("error").innerText = error;
+            return false;
+        }
+        return true;
+    }   
+
+function myFunction() {
+	document.getElementById("error").innerHTML = ("Your Form Has Been Submitted");
+}
+
+
+</script>
+</html>
