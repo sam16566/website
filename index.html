@@ -1,0 +1,162 @@
+
+<html>
+<head>
+<style>
+
+.title {
+
+position:relative;
+background-image:url("https://a.travel-assets.com/findyours-php/viewfinder/images/res70/51000/51752-Cn-Tower.jpg");
+background-size:  cover;
+height:700px;
+width:1505px;
+background-repeat:no-repeat;
+display:flex;
+
+}
+
+h1 {
+	margin-right:200px;
+	margin-left:700px;
+	margin-top:300px;
+	}
+
+ul {
+	list-style-type:none;
+	padding: 10px;
+	height: 50px;
+	background-color: #333;
+	margin: 0;
+	display:flex;
+}	
+li {
+	position: flex;
+}
+
+li a {
+	display: block;
+	text-align: center;
+	padding: 14px 16px;
+	text-decoration: none;
+	color: white;
+}
+li a:hover {
+	background-color: #111;
+}
+
+.active {
+	background-color: #04AA6D;
+}
+.dropbtn {
+	color: white;
+	text-align: left;
+	padding: 14px 16px;
+  display:block;
+      
+    }
+
+    
+    .dropdown {
+      
+      background-color: #333;
+     position:relative;
+    }
+      
+    
+    .dropdown:hover .dropbtn {
+      background-color: #111;
+      
+       
+    }
+    .link {
+display:none;
+position:absolute;
+z-index:1;
+
+    }
+
+    .link a {
+
+    	background-color:#333;
+    	color:white;
+    	padding: 10px 10px;
+    	text-decoration:none;
+    	display:block;
+    	text-align:left;
+    }
+
+    .link a:hover {
+    	background-color: #111;
+    	
+    }
+
+
+    .dropdown:hover .link {
+    	display:block;
+    	}
+
+    .dropdown:hover .dropbtn {
+
+    	background-color: #111;
+    }
+ .buttons {
+    
+    margin-top:400px;
+    margin-right:200px;
+    margin-left:-380px;
+    
+ }
+    .buttons button{
+        font-size: 30px;
+        background-color:#5CDCCD;
+        border-radius:10px;
+    }
+</style>
+</head>	
+
+<body>
+	
+<ul>
+	<li><a href = "toronto2.html">Home</a></li>
+	<li><a href = "contact1.html">Contact</a></li>
+	<li><a href = "about1.html">About</a></li>
+  <li class = "dropdown"><a href = "#" class = "dropbtn">Cities</a>
+  <div class = "link">
+    <a href = "Mississuaga2.html">Mississauga</a>
+    <a href = "Brampton1.html">Brampton</a>
+    <a href = "Ottawa1.html">Ottawa</a>
+</div>
+</li>
+</ul>
+
+<div class = "title">
+<h1>
+Toronto
+</h1>
+<div class = "buttons">
+<audio id = "song" src = "o-canada.mp3"></audio>
+<center>
+<h2>National Anthem</h2>
+
+      <button onclick = "playSong()">▶Play</button>
+      <button onclick = "pauseSong()">⏸ Pause</button></center>
+  </div>
+</body>
+
+ <script>
+    const song = document.getElementById("song");
+    
+
+     function playSong(){
+        
+        song.play();
+       
+      }
+
+      function pauseSong(){
+
+        song.pause();
+      }
+  </script>
+
+</html>
